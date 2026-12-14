@@ -1,0 +1,16 @@
+Loaded 10000 rows through SQLite; failure rate=3.39%
+Tuning LogisticRegression: 8 candidates, 5 folds
+Tuning DecisionTree: 8 candidates, 5 folds
+Tuning RandomForest: 8 candidates, 5 folds
+Tuning XGBoost: 8 candidates, 5 folds
+Tuning LightGBM: 8 candidates, 5 folds
+LSTM epoch 1: loss=1.3124, validation AP=0.0761
+LSTM epoch 2: loss=1.2630, validation AP=0.1172
+LSTM epoch 3: loss=1.2291, validation AP=0.1109
+LSTM epoch 4: loss=1.2058, validation AP=0.1026
+LSTM epoch 5: loss=1.1917, validation AP=0.0949
+LSTM epoch 6: loss=1.1356, validation AP=0.0876
+LSTM epoch 7: loss=1.1236, validation AP=0.0975
+LSTM epoch 8: loss=1.1002, validation AP=0.0986
+LSTM epoch 9: loss=1.1093, validation AP=0.0996
+Done. Selected classifier: LightGBM. Open reports/report.html

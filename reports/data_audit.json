@@ -1,0 +1,28 @@
+{
+  "raw_rows": 10000,
+  "clean_rows": 10000,
+  "duplicate_rows_removed": 0,
+  "missing_values": {
+    "UDI": 0,
+    "Product ID": 0,
+    "Type": 0,
+    "Air temperature [K]": 0,
+    "Process temperature [K]": 0,
+    "Rotational speed [rpm]": 0,
+    "Torque [Nm]": 0,
+    "Tool wear [min]": 0,
+    "Machine failure": 0,
+    "TWF": 0,
+    "HDF": 0,
+    "PWF": 0,
+    "OSF": 0,
+    "RNF": 0
+  },
+  "failures": 339,
+  "failure_rate": 0.0339,
+  "failure_mode_union_disagreements": 27,
+  "source": "https://archive.ics.uci.edu/static/public/601/ai4i+2020+predictive+maintenance+dataset.zip",
+  "sha256": "dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e",
+  "license": "CC BY 4.0",
+  "citation": "AI4I 2020 Predictive Maintenance Dataset. UCI. https://doi.org/10.24432/C5HS5C"
+}

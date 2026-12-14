@@ -1,0 +1,6 @@
+model,validation_average_precision
+LogisticRegression,0.3695021633031616
+DecisionTree,0.44963566872768823
+RandomForest,0.6691357732984793
+XGBoost,0.7286359849015186
+LightGBM,0.7886863303133229
