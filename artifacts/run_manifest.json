@@ -1,0 +1,48 @@
+{
+  "timestamp_utc": "2026-09-23T16:14:37.763765+00:00",
+  "python": "3.11.15",
+  "config": {
+    "iterations": 8,
+    "epochs": 30,
+    "sequence_length": 20,
+    "stage": "all"
+  },
+  "random_seed": 42,
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.2.0",
+    "lightgbm": "4.7.0",
+    "torch": "2.14.0"
+  },
+  "selected_model": "LightGBM",
+  "best_parameters": {
+    "LogisticRegression": {
+      "model__C": 0.1
+    },
+    "DecisionTree": {
+      "model__min_samples_leaf": 5,
+      "model__max_depth": null
+    },
+    "RandomForest": {
+      "model__n_estimators": 150,
+      "model__min_samples_leaf": 1,
+      "model__max_features": 0.8,
+      "model__max_depth": null
+    },
+    "XGBoost": {
+      "model__subsample": 0.8,
+      "model__n_estimators": 300,
+      "model__max_depth": 5,
+      "model__learning_rate": 0.15
+    },
+    "LightGBM": {
+      "model__num_leaves": 15,
+      "model__n_estimators": 300,
+      "model__min_child_samples": 20,
+      "model__learning_rate": 0.15
+    }
+  },
+  "data_sha256": "dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e"
+}
